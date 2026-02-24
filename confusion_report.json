@@ -1,0 +1,63 @@
+{
+  "confusion_matrix": [
+    [
+      3548,
+      211,
+      647
+    ],
+    [
+      293,
+      3698,
+      268
+    ],
+    [
+      754,
+      312,
+      3174
+    ]
+  ],
+  "normalized_matrix": [
+    [
+      0.805265546981389,
+      0.047889241942805263,
+      0.14684521107580573
+    ],
+    [
+      0.06879549189950693,
+      0.8682789387180089,
+      0.06292556938248416
+    ],
+    [
+      0.17783018867924527,
+      0.07358490566037736,
+      0.7485849056603774
+    ]
+  ],
+  "class_mixing": [
+    {
+      "true_class": "Gram",
+      "predicted_as": "Wheat",
+      "percentage": 14.7
+    },
+    {
+      "true_class": "Mustard",
+      "predicted_as": "Gram",
+      "percentage": 6.9
+    },
+    {
+      "true_class": "Mustard",
+      "predicted_as": "Wheat",
+      "percentage": 6.3
+    },
+    {
+      "true_class": "Wheat",
+      "predicted_as": "Gram",
+      "percentage": 17.8
+    },
+    {
+      "true_class": "Wheat",
+      "predicted_as": "Mustard",
+      "percentage": 7.4
+    }
+  ]
+}

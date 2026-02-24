@@ -1,0 +1,19 @@
+{
+  "test_metrics": {
+    "accuracy": 0.8074389771406432,
+    "f1_macro": 0.8075609939489325,
+    "precision": 0.8081560843749976,
+    "recall": 0.8073764637865918,
+    "f1_Gram": 0.7883568492389734,
+    "f1_Mustard": 0.8721698113207547,
+    "f1_Wheat": 0.7621563212870692
+  },
+  "config": {
+    "d_model": 128,
+    "nhead": 8,
+    "num_layers": 4,
+    "optical_features": 13,
+    "sar_features": 4,
+    "seed": 42
+  }
+}
